@@ -1,0 +1,7 @@
+python-dotenv
+crewai 
+pandas 
+yfinance 
+matplotlib
+pydantic
+mcp

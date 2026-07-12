@@ -1,0 +1,19 @@
+{
+    "transfers": [
+      {
+        "from": "Operating_Account",
+        "to": "Reserve_Account",
+        "amount": 50000,
+        "date": "2025-09-20"
+      }
+    ],
+    "hedges": [
+      {
+        "type": "FX Forward",
+        "notional": 200000,
+        "currency_pair": "USD/PKR",
+        "date": "2025-09-22"
+      }
+    ]
+  }
+  

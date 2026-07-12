@@ -1,0 +1,9 @@
+{
+    "transfers": [
+      {"from_entity": "A", "to_entity": "B", "ccy": "USD", "amount": 5000, "rationale": "cover B shortfall"}
+    ],
+    "hedges": [
+      {"entity": "A", "ccy": "EUR", "tenor_days": 30, "notional": 10000, "rationale": "cover EUR exposure"}
+    ]
+  }
+  

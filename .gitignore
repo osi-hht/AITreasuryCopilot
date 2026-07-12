@@ -1,0 +1,24 @@
+# Python-generated files
+
+__pycache__/
+
+*.py[oc]
+
+build/
+
+dist/
+
+wheels/
+
+*.egg-info
+
+logs/
+
+logs/audit/
+
+# Virtual environments
+
+.venv
+
+.env 
+

@@ -1,0 +1,8 @@
+min_buffer_multiplier: 1.2
+max_hedge_pct: 0.8
+max_single_hedge_notional: 10000000
+approved_instruments:
+  - internal_transfer
+  - fx_forward_30d
+  - fx_forward_90d
+  - short_term_deposit

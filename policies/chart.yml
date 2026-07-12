@@ -1,0 +1,45 @@
+# Starter Chart of Accounts mapping
+# Expand this file with your actual GL codes and categories
+
+pnl:
+  revenue:
+    - "4000"
+    - "4010"
+  cogs:
+    - "5000"
+    - "5010"
+  operating_expenses:
+    - "6000"
+    - "6010"
+    - "6020"
+  payroll:
+    - "6100"
+
+balance_sheet:
+  assets:
+    cash:
+      - "1000"
+      - "1010"
+    accounts_receivable:
+      - "1100"
+    other_assets:
+      - "1200"
+  liabilities:
+    accounts_payable:
+      - "2000"
+    accrued_expenses:
+      - "2100"
+  equity:
+    retained_earnings:
+      - "3000"
+
+cash_flow:
+  operating:
+    - "1000"
+    - "1100"
+    - "2000"
+    - "2100"
+  investing:
+    - "1500"
+  financing:
+    - "2500"

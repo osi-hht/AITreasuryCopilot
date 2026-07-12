@@ -1,0 +1,5 @@
+date,entity,account_code,debit,credit,subledger_ref
+2025-09-01,EntityA,4001,1000,0,INV001
+2025-09-01,EntityA,2001,0,1000,INV001
+2025-09-02,EntityB,5001,500,0,PAY001
+2025-09-02,EntityB,2001,0,500,INV999
